@@ -1,0 +1,3 @@
+Hello Cisco!
+This is a demo file transfer using Python socket programming.
+- Sent from Client to Server
